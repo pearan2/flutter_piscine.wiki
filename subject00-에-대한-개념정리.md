@@ -20,3 +20,6 @@ the-difference-between-required-and-required-in-flutter-what-is-the-di
 - 요약하자면, dart 에서는 string? 이런식으로 쓰면 null 이 들어올수 있다는 뜻이였는데,
 2버전 이전에는 @required string? 뭐 이런식으로 썼나보다. 근데 이래바짜 null 체크를 컴파일러가 했었는데, 2버전부터는 required 로 해주면 널체크를 컴파일러가 더이상 하지 않고, 확실시 해주는 것 같다. 한마디로 더 좋다는 소리 위 참조에서는 모든 @required 를 required 로 바꾸는 것이 권장되는 듯 하다.
 
+### lifecycle (stateful widget)
+참조 : https://dev-yakuza.posstree.com/ko/flutter/widget/lifecycle/
+
